@@ -1,0 +1,88 @@
+body{
+    background-color: #080F28;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}
+
+.card{
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 2px 2px 10px #7b7d83;
+}
+.card-img-top{
+    object-fit: cover;
+    border-radius: 16px;
+    width: 343px;
+    margin-top: 3px;
+    height: 180px;
+}
+
+.text-center{
+    font-size: 22px !important;
+    letter-spacing: 2px;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: escribir 3s steps(40) forwards, parpadeo 0.6s infinite;
+}
+
+@keyframes escribir {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+ 
+
+.card-text{
+    font-size: 16px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    
+}
+
+
+.list-unstyled{
+    text-align: justify;
+    margin-top: 10px;
+    margin: 12px 12px 12px 12px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.urls{
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+}
+.btn-sm{
+    background-color: #080F28;
+    border: none;
+    display: block;
+    margin: auto;
+    width: 300px;
+    font-size: 18px;
+    
+}
+
+.btn-sm:hover{
+    box-shadow: 1px 1px 7px #a65110fa;
+    background-color: #a65110ef ;
+}
+
+.btn-secondary{
+    background-color: #080F28;
+    width: 100px;
+}
+
+.btn-secondary:hover{
+    box-shadow: 1px 1px 7px #a65110fa;
+    background-color: #a65110ef ;
+    
+}
+
+
